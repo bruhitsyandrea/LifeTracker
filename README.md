@@ -1,17 +1,103 @@
-# Android ANT+ API
-This PluginLib library file, when included in your application, enables you to connect to and communicate with ANT+ devices through a high level API. It abstracts most of the heavy lifting of managing connections and decoding data. For use cases that are not addressed by existing ANT+ device profiles, developers must use the AntLib included in the ANT Android SDK to communicate directly with the ANT protocol and create and connect to custom ANT networks instead.
+# LifeTracker 📱
 
-Note: To view the Javadoc information online, visit http://www.thisisant.com/developer/resources/api-documentation/
+A personal iOS productivity app built with SwiftUI to help track daily habits, job applications, to-dos, and LeetCode progress — all in one place.
 
-<i>Note about member-only features: As a benefit of ANT+ Membership, members get exclusive access to new profiles and features for a given time period. For more information see http://www.thisisant.com/business/go-ant/levels-and-benefits/. Once your ANT+ Membership is activated, the ANT+ Member-only version of the library can be obtained from http://www.thisisant.com/developer/resources/downloads/ in the member-only release section. </i>
+> Built for myself because I needed one tool that actually fits my life.
 
-## Contents
-* PluginLib (.jar) - The library file to include in your project. Refer to special note above for information concerning accessing member-only features.
-* PluginLib Javadoc (.zip) - The ANTlib Javadoc you can reference from your project
-* FIT library (.jar) - referenced by several PluginLib functions dealing with ANTFS downloads and FIT files. Include this in your app when using those functions to prevent the compiler from complaining about missing references (For more information on FIT files and formats refer to the full featured FIT SDK download at http://www.thisisant.com/resources/fit/).
+---
 
-Documentation for the latest APIs can also be accessed online at http://www.thisisant.com/APIassets/Android_ANT_plus_plugins_API/index.html
+## 📸 Screenshots
 
+<!-- Replace the placeholders below with your actual screenshots -->
 
-## Changelog
-See changelog in ANT SDK root folder readme
+| Tracker | Summary | Jobs |
+|--------|---------|------|
+| ![Tracker](screenshots/tracker.png) | ![Summary](screenshots/summary.png) | ![Jobs](screenshots/jobs.png) |
+
+| To-Do | LeetCode | LeetCode Detail |
+|-------|----------|----------------|
+| ![Todo](screenshots/todo.png) | ![LeetCode](screenshots/leetcode.png) | ![Detail](screenshots/leetcode-detail.png) |
+
+---
+
+## 🎥 Demo
+
+<!-- Drop your screen recording here after uploading to GitHub or YouTube -->
+> Coming soon
+
+---
+
+## ✨ Features
+
+### 📅 Activity Tracker
+- Track any daily habit with a custom emoji and color
+- Tap a date on the built-in calendar to log for any day
+- Set daily goals with a progress bar and confetti 🎉 when you hit them
+- Tracks streaks automatically
+
+### 📊 Summary
+- Weekly, monthly, and all-time counts per activity
+- Streak counter per habit
+- Quick stats for jobs tracked and todos completed
+
+### 💼 Job Tracker
+- Log job applications with company, role, status, applied date, job link, and full job description
+- Filter by status: Applied, Phone Screen, Interview, Offer, Rejected, Ghosted
+- Update application status with one tap
+
+### ✅ To-Do List
+- Add tasks with priority levels (Low / Medium / High) and optional due dates
+- Auto-sorts by priority and due date
+- Overdue tasks highlighted in red
+- Completed tasks collapse into a togglable section
+
+### 💻 LeetCode Journal
+- Log solutions with question number, title, difficulty, language, and tags
+- Paste and save your full solution code with monospaced syntax display
+- Copy code to clipboard with one tap
+- Filter by difficulty (Easy / Medium / Hard) and topic tags
+- Search by number, title, or tag
+- Link directly to the LeetCode problem
+
+---
+
+## 🛠 Tech Stack
+
+- **Swift** & **SwiftUI** — built entirely with native iOS frameworks
+- **UserDefaults + Codable** — lightweight local persistence
+- **MVVM architecture** — single shared `AppViewModel` across all tabs
+- **ConfettiSwiftUI** — goal celebration animation
+- No backend, no accounts — fully offline and private
+
+---
+
+## 📁 Project Structure
+
+```
+LifeTracker/
+├── ContentView.swift        # Models, AppViewModel, Activity Tracker, Tab setup
+├── SummaryView.swift        # Stats and streaks per activity
+├── JobTrackerView.swift     # Job application tracker
+├── TodoView.swift           # To-do list
+├── LeetCodeView.swift       # LeetCode solution journal
+└── LifeTrackerApp.swift     # App entry point
+```
+
+---
+
+## 🚀 Getting Started
+
+1. Clone the repo
+   ```bash
+   git clone https://github.com/bruhitsyandrea/LifeTracker.git
+   ```
+2. Open `LifeTracker.xcodeproj` in Xcode
+3. Install the [ConfettiSwiftUI](https://github.com/simibac/ConfettiSwiftUI) package via Swift Package Manager if not already resolved
+4. Run on simulator or a physical device (iOS 16+)
+
+---
+
+## 👩‍💻 Author
+
+**Yi-Wen (Andrea) Chen**  
+[GitHub](https://github.com/bruhitsyandrea)
